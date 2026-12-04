@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FIRST NOTE — Detail Passport</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1024px; height: 1024px;
+    background: #0d0b1e;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #f5efe0;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 52px 64px 56px;
+  }
+  .top {
+    text-align: center;
+    border-bottom: 2px solid #c9a227;
+    padding-bottom: 22px;
+    width: 100%;
+  }
+  .top .kicker {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 19px; letter-spacing: 7px; color: #c9a227;
+    text-transform: uppercase;
+  }
+  .top h1 {
+    font-size: 44px; font-weight: normal; letter-spacing: 4px;
+    margin-top: 10px;
+  }
+  .top .sub {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 20px; color: #b8b2c9; margin-top: 8px;
+  }
+  .stamp-wrap {
+    margin-top: 34px;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .stamp {
+    width: 360px; height: 360px;
+    border-radius: 50%;
+    border: 4px solid #c9a227;
+    box-shadow: 0 0 0 10px #1a1733, 0 0 44px rgba(201,162,39,.45);
+    overflow: hidden;
+    background: #14112a;
+  }
+  .stamp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .stamp-name {
+    font-size: 40px; letter-spacing: 6px; margin-top: 26px;
+  }
+  .stamp-sub {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 21px; color: #c9a227; letter-spacing: 3px; margin-top: 8px;
+  }
+  .details {
+    margin-top: 36px; width: 100%;
+    border-top: 1px solid #3a3458;
+    padding-top: 28px;
+    display: flex; flex-direction: column; gap: 20px;
+  }
+  .row {
+    display: flex; align-items: baseline; gap: 18px;
+  }
+  .label {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 19px; letter-spacing: 4px; color: #b8b2c9;
+    width: 240px; flex-shrink: 0; text-transform: uppercase;
+  }
+  .value { font-size: 33px; letter-spacing: 1px; }
+  .value.mono { font-family: 'Courier New', monospace; font-size: 30px; }
+  .notes { display: flex; gap: 8px; }
+  .note {
+    font-family: 'Courier New', monospace;
+    font-size: 25px; font-weight: bold;
+    background: #1a1733; border: 1.5px solid #c9a227; border-radius: 8px;
+    padding: 7px 11px; color: #f5efe0;
+  }
+  .foot {
+    margin-top: auto;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 18px; color: #8f88a8; letter-spacing: 1px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="kicker">Symphony &middot; Rhapsody No. 1</div>
+    <h1>DETAIL PASSPORT</h1>
+    <div class="sub">The FIRST NOTE stamp &mdash; Soundcheck, Day 1</div>
+  </div>
+
+  <div class="stamp-wrap">
+    <div class="stamp"><img src="badge-first-note.webp" alt="FIRST NOTE badge"></div>
+    <div class="stamp-name">FIRST NOTE</div>
+    <div class="stamp-sub">BADGE #477 &middot; SOULBOUND &middot; DAY 1</div>
+  </div>
+
+  <div class="details">
+    <div class="row">
+      <div class="label">Name</div>
+      <div class="value">fresha</div>
+    </div>
+    <div class="row">
+      <div class="label">Prelude Pass</div>
+      <div class="value">#376</div>
+    </div>
+    <div class="row">
+      <div class="label">Melody</div>
+      <div class="notes">
+        <span class="note">D4</span><span class="note">A5</span><span class="note">E4</span><span class="note">E5</span><span class="note">D5</span><span class="note">C4</span><span class="note">G5</span><span class="note">A4</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">Streak 1 day &middot; First check-in 4 Dec 2026 &middot; 0x5Fc1&hellip;35A9 &middot; BNB Chain</div>
+</body>
+</html>
